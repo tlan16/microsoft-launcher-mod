@@ -1,4 +1,4 @@
-This is a demo of using REA and GitHub Copilot to modify a publicly distributed Android application.
+This is a demo of using REA ([Reverse engineer anything](https://github.com/morluto/rea)) and GitHub Copilot to modify a publicly distributed Android application.
 
 ---
 
